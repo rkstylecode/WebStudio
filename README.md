@@ -4,7 +4,7 @@ WebStudio is a browser-based live code editor for **HTML, CSS, and JavaScript** 
 
 ## 🌐 Live Demo
 
-https://yourusername.github.io/WebStudio/
+https://rkstylecode.github.io/WebStudio/
 
 ---
 
